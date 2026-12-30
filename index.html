@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#075b45">
+  <meta name="description" content="Noor-ul-Quran - Quran Arabic text with Urdu translation">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>نور القرآن | Noor-ul-Quran</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">۞</div>
+    <div><div class="brand">نور القرآن</div><small>Noor-ul-Quran</small></div>
+    <button id="themeBtn" class="icon-btn" aria-label="Theme">☾</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-pattern">﷽</div>
+      <p class="eyebrow">القرآن الكريم</p>
+      <h1>دل کو قرآن کے نور سے روشن کریں</h1>
+      <p>عربی تلاوت اور اردو ترجمہ</p>
+      <button id="continueBtn" class="primary-btn">قرآن پڑھنا شروع کریں</button>
+    </section>
+
+    <section class="quick-grid">
+      <button class="quick-card" id="surahShortcut"><span>📖</span><b>سورتیں</b><small>114 سورتیں</small></button>
+      <button class="quick-card" id="bookmarkShortcut"><span>🔖</span><b>محفوظ آیات</b><small>آپ کے بُک مارکس</small></button>
+      <button class="quick-card" id="searchShortcut"><span>🔎</span><b>تلاش</b><small>سورت تلاش کریں</small></button>
+    </section>
+
+    <section class="section-head" id="surahSection">
+      <div><h2>قرآن پاک</h2><p>سورت منتخب کریں</p></div>
+      <span class="pill">114 سورتیں</span>
+    </section>
+    <input id="searchInput" class="search" type="search" placeholder="سورت کا نام یا نمبر تلاش کریں..." aria-label="Search surah">
+    <div id="status" class="status">سورتوں کی فہرست لوڈ ہو رہی ہے…</div>
+    <div id="surahList" class="surah-list"></div>
+
+    <section id="reader" class="reader hidden">
+      <div class="reader-head">
+        <button id="backBtn" class="back-btn">→ واپس</button>
+        <div><h2 id="readerTitle">سورۃ</h2><p id="readerMeta"></p></div>
+      </div>
+      <div id="verses" class="verses"></div>
+    </section>
+
+    <section id="bookmarks" class="hidden">
+      <div class="section-head"><div><h2>محفوظ آیات</h2><p>آپ کی منتخب کردہ آیات</p></div></div>
+      <div id="bookmarkList"></div>
+    </section>
+  </main>
+
+  <footer>بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ<small>قرآن پاک کا متن اور ترجمہ مستند ماخذ سے حاصل کیا جاتا ہے۔</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
